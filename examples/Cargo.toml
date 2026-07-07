@@ -1,0 +1,169 @@
+# examples/Cargo.toml
+
+[package]
+name = "a-byte-of-rust-examples"
+version = "0.1.0"
+edition = "2024"
+license = "CC-BY-SA-4.0"
+authors = ["lvhaifeng"]
+publish = false
+description = "A Byte of Rust 一书的所有可运行示例"
+
+[lib]
+path = "lib.rs"
+
+# 第 01 章
+[[example]]
+name = "ch01_01_hello"
+path = "ch01/01_hello.rs"
+
+# 第 03 章
+[[example]]
+name = "ch03_01_hello_cargo"
+path = "ch03/01_hello_cargo.rs"
+[[example]]
+name = "ch03_02_println_demo"
+path = "ch03/02_println_demo.rs"
+[[example]]
+name = "ch03_03_comments"
+path = "ch03/03_comments.rs"
+
+# 第 04 章
+[[example]]
+name = "ch04_01_variables"
+path = "ch04/01_variables.rs"
+[[example]]
+name = "ch04_02_types"
+path = "ch04/02_types.rs"
+[[example]]
+name = "ch04_03_functions"
+path = "ch04/03_functions.rs"
+[[example]]
+name = "ch04_04_strings"
+path = "ch04/04_strings.rs"
+
+# 第 05 章
+[[example]]
+name = "ch05_01_operators"
+path = "ch05/01_operators.rs"
+[[example]]
+name = "ch05_02_ranges"
+path = "ch05/02_ranges.rs"
+
+# 第 06 章
+[[example]]
+name = "ch06_01_if_loop"
+path = "ch06/01_if_loop.rs"
+[[example]]
+name = "ch06_02_for_match"
+path = "ch06/02_for_match.rs"
+
+# 第 07 章
+[[example]]
+name = "ch07_01_move"
+path = "ch07/01_move.rs"
+[[example]]
+name = "ch07_02_functions"
+path = "ch07/02_functions.rs"
+[[example]]
+name = "ch07_03_drop"
+path = "ch07/03_drop.rs"
+
+
+# 第 08 章
+[[example]]
+name = "ch08_01_references"
+path = "ch08/01_references.rs"
+[[example]]
+name = "ch08_02_slices"
+path = "ch08/02_slices.rs"
+
+# 第 09 章
+[[example]]
+name = "ch09_01_struct"
+path = "ch09/01_struct.rs"
+[[example]]
+name = "ch09_02_enum"
+path = "ch09/02_enum.rs"
+
+# 第 10 章
+[[example]]
+name = "ch10_01_match_patterns"
+path = "ch10/01_match_patterns.rs"
+[[example]]
+name = "ch10_02_destructuring"
+path = "ch10/02_destructuring.rs"
+
+# 第 11 章
+[[example]]
+name = "ch11_01_modules"
+path = "ch11/01_modules.rs"
+[[example]]
+name = "ch11_02_crate_deps"
+path = "ch11/02_crate_deps.rs"
+
+# 第 12 章
+[[example]]
+name = "ch12_01_result"
+path = "ch12/01_result.rs"
+[[example]]
+name = "ch12_02_custom_error"
+path = "ch12/02_custom_error.rs"
+
+# 第 13 章
+[[example]]
+name = "ch13_01_vec"
+path = "ch13/01_vec.rs"
+[[example]]
+name = "ch13_02_hashmap"
+path = "ch13/02_hashmap.rs"
+
+# 第 14 章
+[[example]]
+name = "ch14_01_generics"
+path = "ch14/01_generics.rs"
+[[example]]
+name = "ch14_02_traits"
+path = "ch14/02_traits.rs"
+
+# 第 15 章
+[[example]]
+name = "ch15_01_closures"
+path = "ch15/01_closures.rs"
+[[example]]
+name = "ch15_02_iterators"
+path = "ch15/02_iterators.rs"
+
+# 第 16 章
+[[example]]
+name = "ch16_01_lifetimes"
+path = "ch16/01_lifetimes.rs"
+[[example]]
+name = "ch16_02_tests"
+path = "ch16/02_tests.rs"
+[[example]]
+name = "ch16_03_cli_tool"
+path = "ch16/03_cli_tool.rs"
+
+# 附录 A1 智能指针
+[[example]]
+name = "cha1_01_box_rc"
+path = "cha1/01_box_rc.rs"
+
+# 附录 A2 并发与异步
+[[example]]
+name = "cha2_01_threads"
+path = "cha2/01_threads.rs"
+
+# 附录 A3 unsafe 与 FFI
+[[example]]
+name = "cha3_01_unsafe"
+path = "cha3/01_unsafe.rs"
+
+# 第 17 章 迈出下一步
+[[example]]
+name = "ch17_01_resources"
+path = "ch17/01_resources.rs"
+[profile.release]
+opt-level = 3
+lto = "thin"

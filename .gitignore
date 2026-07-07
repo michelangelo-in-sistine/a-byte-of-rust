@@ -1,0 +1,29 @@
+# Build artifacts
+build/
+doxygen/output/
+doxygen/html/
+doxygen/latex/
+
+# Rust
+examples/target/
+**/*.rs.bk
+Cargo.lock
+
+# Markdown preview temp files (Codex/编辑器)
+_mdview_*.html
+*.md.html
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Editor
+.vscode/
+.idea/
+*.iml
+
+# Misc
+*.tmp
+*.bak
